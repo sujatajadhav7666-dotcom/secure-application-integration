@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Internship Board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Internship Board</h1>
+
+  <div id="status">Loading internships...</div>
+  <div id="list"></div>
+  <button id="retryBtn" style="display:none">Retry</button>
+
+  <h2>Apply Now</h2>
+  <form id="applyForm" novalidate>
+    <input id="name" placeholder="Full Name">
+    <p class="error" id="nameError"></p>
+
+    <input id="email" placeholder="Email">
+    <p class="error" id="emailError"></p>
+
+    <select id="internshipId">
+      <option value="">Select Internship</option>
+    </select>
+    <p class="error" id="internshipError"></p>
+
+    <button type="submit" id="submitBtn">Submit Application</button>
+    <p id="formStatus"></p>
+  </form>
+
+  <script src="app.js"></script>
+</body>
+</html>
